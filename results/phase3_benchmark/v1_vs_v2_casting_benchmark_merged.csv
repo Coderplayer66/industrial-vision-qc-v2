@@ -1,0 +1,5 @@
+model,n_test,accuracy_pct,precision_pct,recall_pct,f1_pct,fnr_pct,fpr_pct,image_auroc,tp,tn,fp,fn,latency_ms_per_img,peak_vram_gb,eval_notes
+V1_OpenCV_Polar_C2_Baseline,800,86.88,89.3,91.15,90.21,8.85,21.56,,484,211,58,47,10.24,0,Full V1 held-out split (269 good + 531 defect); CPU single-core
+V2_Patchcore_256x256,374,95.99,96.64,97.74,97.19,2.26,8.26,0.9901,259,100,9,6,39.55,3.25,Clean v2 test split (109 good + 265 defect; Folder default val_split_ratio=0.5 of 747)
+V2_Patchcore_512x512,374,96.79,96,99.62,97.78,0.38,10.09,0.9953,264,98,11,1,450.16,12.94,Clean v2 test split (109 good + 265 defect); Folder default val_split_ratio=0.5 of 747
+V2_EfficientAd_256x256,374,90.64,92.59,94.34,93.46,5.66,18.35,0.9619,250,89,20,15,246.67,0,Evaluated from saved v1/weights/lightning/model.ckpt; VRAM not captured during checkpoint-only eval

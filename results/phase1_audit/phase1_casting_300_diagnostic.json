@@ -1,0 +1,21 @@
+{
+  "dataset": "Dabhi casting_data 300x300 (Diagnostic Only)",
+  "ok_train_vs_ok_test": {
+    "n_train": 2875,
+    "n_test_checked": 262,
+    "hamming_threshold": 6,
+    "n_leaked": 262,
+    "leak_rate_pct": 100.0,
+    "min_dist_observed": 0,
+    "median_min_dist": 0.0
+  },
+  "def_train_vs_def_test": {
+    "n_train": 3758,
+    "n_test_checked": 453,
+    "hamming_threshold": 6,
+    "n_leaked": 447,
+    "leak_rate_pct": 98.68,
+    "min_dist_observed": 0,
+    "median_min_dist": 2.0
+  }
+}

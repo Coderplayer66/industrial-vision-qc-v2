@@ -1,0 +1,154 @@
+{
+  "dataset": "Dabhi casting_512x512 (V1-Aligned Held-Out Split)",
+  "train_good": 250,
+  "candidate_test": {
+    "good": 269,
+    "defect": 531
+  },
+  "clean_test": {
+    "good": 12,
+    "defect": 368
+  },
+  "audit_train_vs_test_good": {
+    "n_train": 250,
+    "n_test_checked": 269,
+    "hamming_threshold": 6,
+    "n_leaked": 257,
+    "leak_rate_pct": 95.54,
+    "min_dist_observed": 0,
+    "median_min_dist": 2.0
+  },
+  "audit_train_vs_test_defect": {
+    "n_train": 250,
+    "n_test_checked": 531,
+    "hamming_threshold": 6,
+    "n_leaked": 163,
+    "leak_rate_pct": 30.7,
+    "min_dist_observed": 0,
+    "median_min_dist": 8.0
+  },
+  "leaked_good_examples": [
+    {
+      "test_file": "cast_ok_0_5472.jpeg",
+      "matched_train_file": "cast_ok_0_4442.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym4"
+    },
+    {
+      "test_file": "cast_ok_0_5515.jpeg",
+      "matched_train_file": "cast_ok_0_3402.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym0"
+    },
+    {
+      "test_file": "cast_ok_0_5524.jpeg",
+      "matched_train_file": "cast_ok_0_3402.jpeg",
+      "min_hamming_dist": 2,
+      "match_type": "d4_phash_sym0"
+    },
+    {
+      "test_file": "cast_ok_0_5536.jpeg",
+      "matched_train_file": "cast_ok_0_1592.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym4"
+    },
+    {
+      "test_file": "cast_ok_0_5548.jpeg",
+      "matched_train_file": "cast_ok_0_2379.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym1"
+    },
+    {
+      "test_file": "cast_ok_0_5565.jpeg",
+      "matched_train_file": "cast_ok_0_5327.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym2"
+    },
+    {
+      "test_file": "cast_ok_0_5573.jpeg",
+      "matched_train_file": "cast_ok_0_1450.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym0"
+    },
+    {
+      "test_file": "cast_ok_0_5576.jpeg",
+      "matched_train_file": "cast_ok_0_373.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym6"
+    },
+    {
+      "test_file": "cast_ok_0_5588.jpeg",
+      "matched_train_file": "cast_ok_0_2295.jpeg",
+      "min_hamming_dist": 0,
+      "match_type": "d4_phash_sym1"
+    },
+    {
+      "test_file": "cast_ok_0_5604.jpeg",
+      "matched_train_file": "cast_ok_0_2818.jpeg",
+      "min_hamming_dist": 2,
+      "match_type": "d4_phash_sym0"
+    }
+  ],
+  "leaked_defect_examples": [
+    {
+      "test_file": "cast_def_0_3855.jpeg",
+      "matched_train_file": "cast_ok_0_2083.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym4"
+    },
+    {
+      "test_file": "cast_def_0_3869.jpeg",
+      "matched_train_file": "cast_ok_0_1450.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym1"
+    },
+    {
+      "test_file": "cast_def_0_3894.jpeg",
+      "matched_train_file": "cast_ok_0_304.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym0"
+    },
+    {
+      "test_file": "cast_def_0_3970.jpeg",
+      "matched_train_file": "cast_ok_0_4974.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym1"
+    },
+    {
+      "test_file": "cast_def_0_3978.jpeg",
+      "matched_train_file": "cast_ok_0_4561.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym5"
+    },
+    {
+      "test_file": "cast_def_0_3989.jpeg",
+      "matched_train_file": "cast_ok_0_1092.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym4"
+    },
+    {
+      "test_file": "cast_def_0_4032.jpeg",
+      "matched_train_file": "cast_ok_0_1083.jpeg",
+      "min_hamming_dist": 4,
+      "match_type": "d4_phash_sym2"
+    },
+    {
+      "test_file": "cast_def_0_4108.jpeg",
+      "matched_train_file": "cast_ok_0_1695.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym7"
+    },
+    {
+      "test_file": "cast_def_0_4109.jpeg",
+      "matched_train_file": "cast_ok_0_1634.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym2"
+    },
+    {
+      "test_file": "cast_def_0_4125.jpeg",
+      "matched_train_file": "cast_ok_0_2472.jpeg",
+      "min_hamming_dist": 6,
+      "match_type": "d4_phash_sym1"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "source": "https://huggingface.co/datasets/meksamiao/mpdd/resolve/main/MPDD.zip",
+  "storage_mode": "per_category_zip_in_datasets_raw_MPDD",
+  "categories": {
+    "bracket_black": {
+      "status": "ready",
+      "archive": "bracket_black.zip",
+      "archive_size_mb": 420.22,
+      "train_good": 289,
+      "test_good": 32,
+      "test_defect_total": 47,
+      "ground_truth_masks": 47,
+      "masks_match_defects": true,
+      "defect_subtypes": {
+        "hole": 12,
+        "scratches": 35
+      },
+      "ground_truth_subtypes": {
+        "hole": 12,
+        "scratches": 35
+      }
+    },
+    "metal_plate": {
+      "status": "ready",
+      "archive": "metal_plate.zip",
+      "archive_size_mb": 156.96,
+      "train_good": 54,
+      "test_good": 26,
+      "test_defect_total": 71,
+      "ground_truth_masks": 71,
+      "masks_match_defects": true,
+      "defect_subtypes": {
+        "major_rust": 14,
+        "scratches": 34,
+        "total_rust": 23
+      },
+      "ground_truth_subtypes": {
+        "major_rust": 14,
+        "scratches": 34,
+        "total_rust": 23
+      }
+    },
+    "tubes": {
+      "status": "ready",
+      "archive": "tubes.zip",
+      "archive_size_mb": 480.2,
+      "train_good": 122,
+      "test_good": 32,
+      "test_defect_total": 69,
+      "ground_truth_masks": 69,
+      "masks_match_defects": true,
+      "defect_subtypes": {
+        "anomalous": 69
+      },
+      "ground_truth_subtypes": {
+        "anomalous": 69
+      }
+    }
+  }
+}

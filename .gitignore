@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.ckpt
+*.pt
+*.pth
+*.onnx
+datasets_raw/
+datasets_clean/
+MUSE_HANDOFF.md
